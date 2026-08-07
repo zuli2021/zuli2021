@@ -45,18 +45,6 @@ It supports disciplined delivery while preserving explicit control over acceptan
 - **Failure transparency** — report blockers and uncertainty instead of disguising partial success.
 - **Extension over redesign** — build foundations that can evolve without repeated architectural replacement.
 
-## **ERR** (Engineering Review Results)
-
-![Evidence](https://img.shields.io/badge/ERR-Evidence_Before_Acceptance-0969DA?style=flat-square)
-![Quality](https://img.shields.io/badge/Quality-Verified_Results-6F42C1?style=flat-square)
-![Accuracy](https://img.shields.io/badge/Accuracy-No_Silent_Guessing-D73A49?style=flat-square)
-
-**ERR is a required quality gate in my engineering process.** It records the available evidence, review findings, risks, blockers, and validation results before work is accepted or allowed to continue.
-
-I do not treat plausible answers, partial success, or unfinished work as completed results. When evidence is insufficient, the work stops, the gap is reported, and the result is refined.
-
-Accuracy, integrity, and long-term value take priority over speed or the appearance of completion.
-
 ## Languages and Core Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -68,23 +56,4 @@ Accuracy, integrity, and long-term value take priority over speed or the appeara
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### Tooling
 
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-Code_Editor-111111?style=flat-square)
-![MobaXterm Professional](https://img.shields.io/badge/MobaXterm_Professional-Remote_Operations-2D8C3C?style=flat-square)
-![WSL](https://img.shields.io/badge/WSL-Linux_on_Windows-0078D4?style=flat-square&logo=windows11&logoColor=white)
-![GitHub CLI](https://img.shields.io/badge/GitHub_CLI-181717?style=flat-square&logo=github&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-Shell_Automation-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Cargo](https://img.shields.io/badge/Cargo-Rust_Tooling-000000?style=flat-square&logo=rust&logoColor=white)
-
-Visual Studio Code, Cursor, MobaXterm Professional, WSL, GitHub CLI, Bash, Cargo, and related tooling support implementation, remote operations, diagnostics, validation, and controlled engineering delivery.
-
-### AI Assistants
-
-![ChatGPT Plus](https://img.shields.io/badge/ChatGPT_Plus-Engineering_Assistant-10A37F?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-Assistant-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-Assistant-4D6BFE?style=flat-square)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-Assistant-000000?style=flat-square&logo=openai&logoColor=white)
-
-These assistants support stronger engineering decisions, review, diagnostics, validation, and project outcomes. Architecture ownership, acceptance, verification, and final delivery remain human-controlled.
